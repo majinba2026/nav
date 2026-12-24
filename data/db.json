@@ -1,0 +1,2308 @@
+[
+  {
+    "id": 1,
+    "title": "AI 工具",
+    "icon": "",
+    "nav": [
+      {
+        "id": 2,
+        "title": "对话助手",
+        "icon": "",
+        "nav": [
+          {
+            "id": 3,
+            "title": "主流大模型",
+            "icon": "",
+            "nav": [
+              {
+                "id": 4,
+                "name": "ChatGPT",
+                "desc": "OpenAI 的对话式 AI 助手",
+                "url": "https://chatgpt.com",
+                "icon": "https://www.google.com/s2/favicons?domain=chatgpt.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 5,
+                "name": "Claude",
+                "desc": "Anthropic 的 AI 助手，长文与代码见长",
+                "url": "https://claude.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=claude.ai&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 6,
+                "name": "Gemini",
+                "desc": "Google 的多模态 AI 助手",
+                "url": "https://gemini.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 7,
+                "name": "DeepSeek",
+                "desc": "国产开源大模型，推理能力强",
+                "url": "https://chat.deepseek.com",
+                "icon": "https://www.google.com/s2/favicons?domain=chat.deepseek.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 8,
+                "name": "Kimi",
+                "desc": "月之暗面出品，长文本处理见长",
+                "url": "https://www.kimi.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.kimi.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 9,
+                "name": "通义千问",
+                "desc": "阿里云大模型助手",
+                "url": "https://www.tongyi.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.tongyi.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 10,
+                "name": "豆包",
+                "desc": "字节跳动 AI 助手",
+                "url": "https://www.doubao.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.doubao.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 11,
+                "name": "Grok",
+                "desc": "xAI 的 AI 助手",
+                "url": "https://grok.com",
+                "icon": "https://www.google.com/s2/favicons?domain=grok.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 12,
+                "name": "Copilot",
+                "desc": "微软 AI 助手，深度集成 Office",
+                "url": "https://copilot.microsoft.com",
+                "icon": "https://www.google.com/s2/favicons?domain=copilot.microsoft.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "title": "AI 搜索与研究",
+        "icon": "",
+        "nav": [
+          {
+            "id": 14,
+            "title": "智能搜索",
+            "icon": "",
+            "nav": [
+              {
+                "id": 15,
+                "name": "Perplexity",
+                "desc": "带引用来源的 AI 搜索引擎",
+                "url": "https://www.perplexity.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=www.perplexity.ai&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 16,
+                "name": "秘塔 AI 搜索",
+                "desc": "无广告的中文 AI 搜索",
+                "url": "https://metaso.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=metaso.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 17,
+                "name": "Felo",
+                "desc": "多语言 AI 搜索与研究",
+                "url": "https://felo.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=felo.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 18,
+                "name": "Genspark",
+                "desc": "AI 搜索与智能体平台",
+                "url": "https://www.genspark.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=www.genspark.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 19,
+                "name": "NotebookLM",
+                "desc": "Google 的资料研读与播客生成工具",
+                "url": "https://notebooklm.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=notebooklm.google.com&sz=64",
+                "rate": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "title": "图像与音视频生成",
+        "icon": "",
+        "nav": [
+          {
+            "id": 21,
+            "title": "创作生成",
+            "icon": "",
+            "nav": [
+              {
+                "id": 22,
+                "name": "Midjourney",
+                "desc": "高质量 AI 绘图",
+                "url": "https://www.midjourney.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.midjourney.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 23,
+                "name": "即梦 AI",
+                "desc": "字节跳动 AI 图片与视频生成",
+                "url": "https://jimeng.jianying.com",
+                "icon": "https://www.google.com/s2/favicons?domain=jimeng.jianying.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 24,
+                "name": "Ideogram",
+                "desc": "擅长文字排版的 AI 绘图",
+                "url": "https://ideogram.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=ideogram.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 25,
+                "name": "Leonardo AI",
+                "desc": "游戏与设计向 AI 绘图",
+                "url": "https://leonardo.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=leonardo.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 26,
+                "name": "Recraft",
+                "desc": "矢量与品牌设计向 AI 生成",
+                "url": "https://www.recraft.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=www.recraft.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 27,
+                "name": "Runway",
+                "desc": "AI 视频生成与编辑",
+                "url": "https://runwayml.com",
+                "icon": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 28,
+                "name": "Suno",
+                "desc": "AI 音乐生成",
+                "url": "https://suno.com",
+                "icon": "https://www.google.com/s2/favicons?domain=suno.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "title": "模型与开发",
+        "icon": "",
+        "nav": [
+          {
+            "id": 30,
+            "title": "模型平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 31,
+                "name": "Hugging Face",
+                "desc": "开源模型与数据集社区",
+                "url": "https://huggingface.co",
+                "icon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 32,
+                "name": "ModelScope 魔搭",
+                "desc": "阿里开源模型社区",
+                "url": "https://www.modelscope.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.modelscope.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 33,
+                "name": "OpenRouter",
+                "desc": "一站式调用多家大模型 API",
+                "url": "https://openrouter.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=openrouter.ai&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 34,
+                "name": "Replicate",
+                "desc": "云端运行开源 AI 模型",
+                "url": "https://replicate.com",
+                "icon": "https://www.google.com/s2/favicons?domain=replicate.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 35,
+                "name": "Google AI Studio",
+                "desc": "免费体验 Gemini API",
+                "url": "https://aistudio.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=aistudio.google.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 36,
+                "name": "DeepSeek 开放平台",
+                "desc": "DeepSeek API 控制台",
+                "url": "https://platform.deepseek.com",
+                "icon": "https://www.google.com/s2/favicons?domain=platform.deepseek.com&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 37,
+            "title": "本地部署与编程",
+            "icon": "",
+            "nav": [
+              {
+                "id": 38,
+                "name": "Ollama",
+                "desc": "本地一键运行开源大模型",
+                "url": "https://ollama.com",
+                "icon": "https://www.google.com/s2/favicons?domain=ollama.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 39,
+                "name": "LM Studio",
+                "desc": "本地大模型图形界面",
+                "url": "https://lmstudio.ai",
+                "icon": "https://www.google.com/s2/favicons?domain=lmstudio.ai&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 40,
+                "name": "Cursor",
+                "desc": "AI 编程编辑器",
+                "url": "https://cursor.com",
+                "icon": "https://www.google.com/s2/favicons?domain=cursor.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 41,
+                "name": "v0",
+                "desc": "Vercel 的 AI 前端生成工具",
+                "url": "https://v0.app",
+                "icon": "https://www.google.com/s2/favicons?domain=v0.app&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 42,
+                "name": "Bolt",
+                "desc": "浏览器里用 AI 建全栈应用",
+                "url": "https://bolt.new",
+                "icon": "https://www.google.com/s2/favicons?domain=bolt.new&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 43,
+                "name": "Gamma",
+                "desc": "AI 生成演示文稿与文档",
+                "url": "https://gamma.app",
+                "icon": "https://www.google.com/s2/favicons?domain=gamma.app&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "开发",
+    "icon": "",
+    "nav": [
+      {
+        "id": 45,
+        "title": "代码托管",
+        "icon": "",
+        "nav": [
+          {
+            "id": 46,
+            "title": "仓库与协作",
+            "icon": "",
+            "nav": [
+              {
+                "id": 47,
+                "name": "GitHub",
+                "desc": "全球最大的代码托管平台",
+                "url": "https://github.com",
+                "icon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 48,
+                "name": "GitLab",
+                "desc": "代码托管与 CI/CD 平台",
+                "url": "https://gitlab.com",
+                "icon": "https://www.google.com/s2/favicons?domain=gitlab.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 49,
+                "name": "Gitee 码云",
+                "desc": "国产代码托管平台",
+                "url": "https://gitee.com",
+                "icon": "https://www.google.com/s2/favicons?domain=gitee.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 50,
+                "name": "Sourcegraph",
+                "desc": "跨仓库代码搜索",
+                "url": "https://sourcegraph.com",
+                "icon": "https://www.google.com/s2/favicons?domain=sourcegraph.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 51,
+                "name": "grep.app",
+                "desc": "开源代码全文搜索",
+                "url": "https://grep.app",
+                "icon": "https://www.google.com/s2/favicons?domain=grep.app&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "title": "云与部署",
+        "icon": "",
+        "nav": [
+          {
+            "id": 53,
+            "title": "部署平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 54,
+                "name": "Cloudflare",
+                "desc": "CDN、DNS 与边缘计算平台",
+                "url": "https://dash.cloudflare.com",
+                "icon": "https://www.google.com/s2/favicons?domain=dash.cloudflare.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 55,
+                "name": "Vercel",
+                "desc": "前端部署平台",
+                "url": "https://vercel.com",
+                "icon": "https://www.google.com/s2/favicons?domain=vercel.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 56,
+                "name": "Netlify",
+                "desc": "静态站部署平台",
+                "url": "https://www.netlify.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.netlify.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 57,
+                "name": "Railway",
+                "desc": "快速部署后端服务",
+                "url": "https://railway.app",
+                "icon": "https://www.google.com/s2/favicons?domain=railway.app&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 58,
+                "name": "Render",
+                "desc": "云应用托管平台",
+                "url": "https://render.com",
+                "icon": "https://www.google.com/s2/favicons?domain=render.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 59,
+                "name": "Fly.io",
+                "desc": "全球边缘应用部署",
+                "url": "https://fly.io",
+                "icon": "https://www.google.com/s2/favicons?domain=fly.io&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 60,
+            "title": "数据库与后端",
+            "icon": "",
+            "nav": [
+              {
+                "id": 61,
+                "name": "Supabase",
+                "desc": "开源 Firebase 替代品",
+                "url": "https://supabase.com",
+                "icon": "https://www.google.com/s2/favicons?domain=supabase.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 62,
+                "name": "Neon",
+                "desc": "Serverless Postgres",
+                "url": "https://neon.tech",
+                "icon": "https://www.google.com/s2/favicons?domain=neon.tech&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 63,
+                "name": "Upstash",
+                "desc": "Serverless Redis 与 Kafka",
+                "url": "https://upstash.com",
+                "icon": "https://www.google.com/s2/favicons?domain=upstash.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 64,
+                "name": "Turso",
+                "desc": "边缘 SQLite 数据库",
+                "url": "https://turso.tech",
+                "icon": "https://www.google.com/s2/favicons?domain=turso.tech&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "title": "文档与社区",
+        "icon": "",
+        "nav": [
+          {
+            "id": 66,
+            "title": "官方文档",
+            "icon": "",
+            "nav": [
+              {
+                "id": 67,
+                "name": "MDN Web Docs",
+                "desc": "Web 开发权威文档",
+                "url": "https://developer.mozilla.org",
+                "icon": "https://www.google.com/s2/favicons?domain=developer.mozilla.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 68,
+                "name": "DevDocs",
+                "desc": "聚合式 API 文档查询",
+                "url": "https://devdocs.io",
+                "icon": "https://www.google.com/s2/favicons?domain=devdocs.io&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 69,
+                "name": "React 文档",
+                "desc": "React 官方文档",
+                "url": "https://react.dev",
+                "icon": "https://www.google.com/s2/favicons?domain=react.dev&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 70,
+                "name": "Vue 文档",
+                "desc": "Vue 官方文档",
+                "url": "https://vuejs.org",
+                "icon": "https://www.google.com/s2/favicons?domain=vuejs.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 71,
+                "name": "Python 文档",
+                "desc": "Python 官方文档",
+                "url": "https://docs.python.org",
+                "icon": "https://www.google.com/s2/favicons?domain=docs.python.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 72,
+                "name": "Go 包文档",
+                "desc": "Go 标准库与包查询",
+                "url": "https://pkg.go.dev",
+                "icon": "https://www.google.com/s2/favicons?domain=pkg.go.dev&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 73,
+                "name": "Rust 文档",
+                "desc": "Rust 官方文档",
+                "url": "https://doc.rust-lang.org",
+                "icon": "https://www.google.com/s2/favicons?domain=doc.rust-lang.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 74,
+                "name": "Cloudflare 开发者文档",
+                "desc": "Workers 与 Pages 文档",
+                "url": "https://developers.cloudflare.com",
+                "icon": "https://www.google.com/s2/favicons?domain=developers.cloudflare.com&sz=64",
+                "rate": 5
+              }
+            ]
+          },
+          {
+            "id": 75,
+            "title": "问答与博客",
+            "icon": "",
+            "nav": [
+              {
+                "id": 76,
+                "name": "Stack Overflow",
+                "desc": "程序员问答社区",
+                "url": "https://stackoverflow.com",
+                "icon": "https://www.google.com/s2/favicons?domain=stackoverflow.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 77,
+                "name": "掘金",
+                "desc": "中文开发者社区",
+                "url": "https://juejin.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=juejin.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 78,
+                "name": "阮一峰的网络日志",
+                "desc": "科技爱好者周刊与博客",
+                "url": "https://www.ruanyifeng.com/blog/",
+                "icon": "https://www.google.com/s2/favicons?domain=www.ruanyifeng.com&sz=64",
+                "rate": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "title": "包管理与在线工具",
+        "icon": "",
+        "nav": [
+          {
+            "id": 80,
+            "title": "包与镜像",
+            "icon": "",
+            "nav": [
+              {
+                "id": 81,
+                "name": "npm",
+                "desc": "JavaScript 包仓库",
+                "url": "https://www.npmjs.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.npmjs.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 82,
+                "name": "PyPI",
+                "desc": "Python 包仓库",
+                "url": "https://pypi.org",
+                "icon": "https://www.google.com/s2/favicons?domain=pypi.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 83,
+                "name": "Docker Hub",
+                "desc": "容器镜像仓库",
+                "url": "https://hub.docker.com",
+                "icon": "https://www.google.com/s2/favicons?domain=hub.docker.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 84,
+                "name": "crates.io",
+                "desc": "Rust 包仓库",
+                "url": "https://crates.io",
+                "icon": "https://www.google.com/s2/favicons?domain=crates.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 85,
+                "name": "jsDelivr",
+                "desc": "免费开源 CDN",
+                "url": "https://www.jsdelivr.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.jsdelivr.com&sz=64",
+                "rate": 5
+              }
+            ]
+          },
+          {
+            "id": 86,
+            "title": "在线开发工具",
+            "icon": "",
+            "nav": [
+              {
+                "id": 87,
+                "name": "StackBlitz",
+                "desc": "浏览器里的开发环境",
+                "url": "https://stackblitz.com",
+                "icon": "https://www.google.com/s2/favicons?domain=stackblitz.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 88,
+                "name": "CodePen",
+                "desc": "前端代码演示与分享",
+                "url": "https://codepen.io",
+                "icon": "https://www.google.com/s2/favicons?domain=codepen.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 89,
+                "name": "regex101",
+                "desc": "正则表达式测试与讲解",
+                "url": "https://regex101.com",
+                "icon": "https://www.google.com/s2/favicons?domain=regex101.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 90,
+                "name": "CyberChef",
+                "desc": "数据编码解码瑞士军刀",
+                "url": "https://gchq.github.io/CyberChef/",
+                "icon": "https://www.google.com/s2/favicons?domain=gchq.github.io&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 91,
+                "name": "Hoppscotch",
+                "desc": "在线 API 调试工具",
+                "url": "https://hoppscotch.io",
+                "icon": "https://www.google.com/s2/favicons?domain=hoppscotch.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 92,
+                "name": "JWT.io",
+                "desc": "JWT 解码与校验",
+                "url": "https://jwt.io",
+                "icon": "https://www.google.com/s2/favicons?domain=jwt.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 93,
+                "name": "Crontab Guru",
+                "desc": "Cron 表达式解释器",
+                "url": "https://crontab.guru",
+                "icon": "https://www.google.com/s2/favicons?domain=crontab.guru&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "title": "设计",
+    "icon": "",
+    "nav": [
+      {
+        "id": 95,
+        "title": "灵感与作品",
+        "icon": "",
+        "nav": [
+          {
+            "id": 96,
+            "title": "设计社区",
+            "icon": "",
+            "nav": [
+              {
+                "id": 97,
+                "name": "Dribbble",
+                "desc": "设计师作品社区",
+                "url": "https://dribbble.com",
+                "icon": "https://www.google.com/s2/favicons?domain=dribbble.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 98,
+                "name": "Behance",
+                "desc": "Adobe 设计作品平台",
+                "url": "https://www.behance.net",
+                "icon": "https://www.google.com/s2/favicons?domain=www.behance.net&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 99,
+                "name": "Awwwards",
+                "desc": "优秀网页设计评选",
+                "url": "https://www.awwwards.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.awwwards.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 100,
+                "name": "站酷",
+                "desc": "中文设计师社区",
+                "url": "https://www.zcool.com.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.zcool.com.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 101,
+                "name": "花瓣网",
+                "desc": "图片灵感采集",
+                "url": "https://huaban.com",
+                "icon": "https://www.google.com/s2/favicons?domain=huaban.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 102,
+                "name": "Pinterest",
+                "desc": "图片灵感发现",
+                "url": "https://www.pinterest.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.pinterest.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "title": "素材资源",
+        "icon": "",
+        "nav": [
+          {
+            "id": 104,
+            "title": "图片与图标",
+            "icon": "",
+            "nav": [
+              {
+                "id": 105,
+                "name": "Unsplash",
+                "desc": "免费高清摄影图片",
+                "url": "https://unsplash.com",
+                "icon": "https://www.google.com/s2/favicons?domain=unsplash.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 106,
+                "name": "Pexels",
+                "desc": "免费图片与视频素材",
+                "url": "https://www.pexels.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.pexels.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 107,
+                "name": "Pixabay",
+                "desc": "免费图片与插画素材",
+                "url": "https://pixabay.com",
+                "icon": "https://www.google.com/s2/favicons?domain=pixabay.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 108,
+                "name": "iconfont",
+                "desc": "阿里矢量图标库",
+                "url": "https://www.iconfont.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.iconfont.cn&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 109,
+                "name": "Flaticon",
+                "desc": "图标素材库",
+                "url": "https://www.flaticon.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.flaticon.com&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 110,
+            "title": "字体与配色",
+            "icon": "",
+            "nav": [
+              {
+                "id": 111,
+                "name": "Google Fonts",
+                "desc": "免费开源字体库",
+                "url": "https://fonts.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=fonts.google.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 112,
+                "name": "Coolors",
+                "desc": "配色方案生成器",
+                "url": "https://coolors.co",
+                "icon": "https://www.google.com/s2/favicons?domain=coolors.co&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "title": "设计工具",
+        "icon": "",
+        "nav": [
+          {
+            "id": 114,
+            "title": "在线设计",
+            "icon": "",
+            "nav": [
+              {
+                "id": 115,
+                "name": "Figma",
+                "desc": "协作式界面设计工具",
+                "url": "https://www.figma.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.figma.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 116,
+                "name": "Canva 可画",
+                "desc": "在线平面设计平台",
+                "url": "https://www.canva.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.canva.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 117,
+                "name": "Photopea",
+                "desc": "在线版 Photoshop",
+                "url": "https://www.photopea.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.photopea.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 118,
+                "name": "Excalidraw",
+                "desc": "手绘风白板与流程图",
+                "url": "https://excalidraw.com",
+                "icon": "https://www.google.com/s2/favicons?domain=excalidraw.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 119,
+                "name": "tldraw",
+                "desc": "在线无限画布白板",
+                "url": "https://www.tldraw.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.tldraw.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 120,
+                "name": "Squoosh",
+                "desc": "Google 出品图片压缩",
+                "url": "https://squoosh.app",
+                "icon": "https://www.google.com/s2/favicons?domain=squoosh.app&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 121,
+                "name": "TinyPNG",
+                "desc": "PNG/JPG 智能压缩",
+                "url": "https://tinypng.com",
+                "icon": "https://www.google.com/s2/favicons?domain=tinypng.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 122,
+                "name": "remove.bg",
+                "desc": "在线抠图去背景",
+                "url": "https://www.remove.bg",
+                "icon": "https://www.google.com/s2/favicons?domain=www.remove.bg&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "title": "实用工具",
+    "icon": "",
+    "nav": [
+      {
+        "id": 124,
+        "title": "文件处理",
+        "icon": "",
+        "nav": [
+          {
+            "id": 125,
+            "title": "转换与传输",
+            "icon": "",
+            "nav": [
+              {
+                "id": 126,
+                "name": "iLovePDF",
+                "desc": "在线 PDF 工具集",
+                "url": "https://www.ilovepdf.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.ilovepdf.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 127,
+                "name": "Convertio",
+                "desc": "在线文件格式转换",
+                "url": "https://convertio.co",
+                "icon": "https://www.google.com/s2/favicons?domain=convertio.co&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 128,
+                "name": "CloudConvert",
+                "desc": "多格式文件转换",
+                "url": "https://cloudconvert.com",
+                "icon": "https://www.google.com/s2/favicons?domain=cloudconvert.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 129,
+                "name": "奶牛快传",
+                "desc": "大文件传输分享",
+                "url": "https://cowtransfer.com",
+                "icon": "https://www.google.com/s2/favicons?domain=cowtransfer.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 130,
+                "name": "WeTransfer",
+                "desc": "大文件传输服务",
+                "url": "https://wetransfer.com",
+                "icon": "https://www.google.com/s2/favicons?domain=wetransfer.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 131,
+                "name": "Wormhole",
+                "desc": "端到端加密文件传输",
+                "url": "https://wormhole.app",
+                "icon": "https://www.google.com/s2/favicons?domain=wormhole.app&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 132,
+        "title": "网络查询",
+        "icon": "",
+        "nav": [
+          {
+            "id": 133,
+            "title": "IP 与测速",
+            "icon": "",
+            "nav": [
+              {
+                "id": 134,
+                "name": "ip.sb",
+                "desc": "简洁的 IP 与出口查询",
+                "url": "https://ip.sb",
+                "icon": "https://www.google.com/s2/favicons?domain=ip.sb&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 135,
+                "name": "IPinfo",
+                "desc": "IP 地理与 ASN 查询",
+                "url": "https://ipinfo.io",
+                "icon": "https://www.google.com/s2/favicons?domain=ipinfo.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 136,
+                "name": "Speedtest",
+                "desc": "全球网速测试",
+                "url": "https://www.speedtest.net",
+                "icon": "https://www.google.com/s2/favicons?domain=www.speedtest.net&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 137,
+                "name": "FAST.com",
+                "desc": "Netflix 出品网速测试",
+                "url": "https://fast.com",
+                "icon": "https://www.google.com/s2/favicons?domain=fast.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 138,
+                "name": "DNSChecker",
+                "desc": "全球 DNS 解析检测",
+                "url": "https://dnschecker.org",
+                "icon": "https://www.google.com/s2/favicons?domain=dnschecker.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 139,
+                "name": "SSL Labs",
+                "desc": "网站 SSL 配置检测",
+                "url": "https://www.ssllabs.com/ssltest/",
+                "icon": "https://www.google.com/s2/favicons?domain=www.ssllabs.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 140,
+                "name": "BGP Tools",
+                "desc": "BGP 路由与 ASN 查询",
+                "url": "https://bgp.tools",
+                "icon": "https://www.google.com/s2/favicons?domain=bgp.tools&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 141,
+                "name": "DownDetector",
+                "desc": "服务故障状态监测",
+                "url": "https://downdetector.com",
+                "icon": "https://www.google.com/s2/favicons?domain=downdetector.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 142,
+        "title": "翻译与语言",
+        "icon": "",
+        "nav": [
+          {
+            "id": 143,
+            "title": "在线翻译",
+            "icon": "",
+            "nav": [
+              {
+                "id": 144,
+                "name": "DeepL",
+                "desc": "高质量机器翻译",
+                "url": "https://www.deepl.com/translator",
+                "icon": "https://www.google.com/s2/favicons?domain=www.deepl.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 145,
+                "name": "Google 翻译",
+                "desc": "多语言在线翻译",
+                "url": "https://translate.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=translate.google.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 146,
+                "name": "有道翻译",
+                "desc": "中文在线翻译",
+                "url": "https://fanyi.youdao.com",
+                "icon": "https://www.google.com/s2/favicons?domain=fanyi.youdao.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 147,
+        "title": "安全与生成",
+        "icon": "",
+        "nav": [
+          {
+            "id": 148,
+            "title": "账号安全",
+            "icon": "",
+            "nav": [
+              {
+                "id": 149,
+                "name": "Bitwarden",
+                "desc": "开源密码管理器",
+                "url": "https://bitwarden.com",
+                "icon": "https://www.google.com/s2/favicons?domain=bitwarden.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 150,
+                "name": "1Password",
+                "desc": "密码管理器",
+                "url": "https://1password.com",
+                "icon": "https://www.google.com/s2/favicons?domain=1password.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 151,
+                "name": "Have I Been Pwned",
+                "desc": "邮箱泄露查询",
+                "url": "https://haveibeenpwned.com",
+                "icon": "https://www.google.com/s2/favicons?domain=haveibeenpwned.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 152,
+                "name": "VirusTotal",
+                "desc": "文件与网址病毒检测",
+                "url": "https://www.virustotal.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.virustotal.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 153,
+                "name": "urlscan.io",
+                "desc": "网址安全扫描与截图",
+                "url": "https://urlscan.io",
+                "icon": "https://www.google.com/s2/favicons?domain=urlscan.io&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 154,
+            "title": "二维码",
+            "icon": "",
+            "nav": [
+              {
+                "id": 155,
+                "name": "草料二维码",
+                "desc": "二维码生成与美化",
+                "url": "https://cli.im",
+                "icon": "https://www.google.com/s2/favicons?domain=cli.im&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "title": "学习成长",
+    "icon": "",
+    "nav": [
+      {
+        "id": 157,
+        "title": "公开课",
+        "icon": "",
+        "nav": [
+          {
+            "id": 158,
+            "title": "在线课程",
+            "icon": "",
+            "nav": [
+              {
+                "id": 159,
+                "name": "Coursera",
+                "desc": "全球大学在线课程",
+                "url": "https://www.coursera.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.coursera.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 160,
+                "name": "edX",
+                "desc": "哈佛 MIT 等名校课程",
+                "url": "https://www.edx.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.edx.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 161,
+                "name": "Khan Academy",
+                "desc": "免费全科学习平台",
+                "url": "https://www.khanacademy.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.khanacademy.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 162,
+                "name": "MIT OpenCourseWare",
+                "desc": "MIT 公开课资料",
+                "url": "https://ocw.mit.edu",
+                "icon": "https://www.google.com/s2/favicons?domain=ocw.mit.edu&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 163,
+                "name": "中国大学 MOOC",
+                "desc": "国内高校慕课平台",
+                "url": "https://www.icourse163.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.icourse163.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 164,
+                "name": "学堂在线",
+                "desc": "清华发起的慕课平台",
+                "url": "https://www.xuetangx.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.xuetangx.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 165,
+        "title": "编程学习",
+        "icon": "",
+        "nav": [
+          {
+            "id": 166,
+            "title": "刷题与路线",
+            "icon": "",
+            "nav": [
+              {
+                "id": 167,
+                "name": "freeCodeCamp",
+                "desc": "免费编程课程与证书",
+                "url": "https://www.freecodecamp.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.freecodecamp.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 168,
+                "name": "LeetCode 力扣",
+                "desc": "算法刷题平台",
+                "url": "https://leetcode.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=leetcode.cn&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 169,
+                "name": "牛客网",
+                "desc": "校招笔试与刷题",
+                "url": "https://www.nowcoder.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.nowcoder.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 170,
+                "name": "roadmap.sh",
+                "desc": "开发者学习路线图",
+                "url": "https://roadmap.sh",
+                "icon": "https://www.google.com/s2/favicons?domain=roadmap.sh&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 171,
+                "name": "CS50",
+                "desc": "哈佛计算机入门课",
+                "url": "https://cs50.harvard.edu",
+                "icon": "https://www.google.com/s2/favicons?domain=cs50.harvard.edu&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 172,
+                "name": "The Odin Project",
+                "desc": "全栈开发自学路线",
+                "url": "https://www.theodinproject.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.theodinproject.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 173,
+        "title": "语言与阅读",
+        "icon": "",
+        "nav": [
+          {
+            "id": 174,
+            "title": "语言学习",
+            "icon": "",
+            "nav": [
+              {
+                "id": 175,
+                "name": "Duolingo 多邻国",
+                "desc": "游戏化语言学习",
+                "url": "https://www.duolingo.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.duolingo.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 176,
+                "name": "Anki",
+                "desc": "间隔重复记忆卡片",
+                "url": "https://apps.ankiweb.net",
+                "icon": "https://www.google.com/s2/favicons?domain=apps.ankiweb.net&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 177,
+                "name": "剑桥词典",
+                "desc": "权威英英词典",
+                "url": "https://dictionary.cambridge.org",
+                "icon": "https://www.google.com/s2/favicons?domain=dictionary.cambridge.org&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 178,
+            "title": "电子书",
+            "icon": "",
+            "nav": [
+              {
+                "id": 179,
+                "name": "微信读书",
+                "desc": "中文电子书阅读",
+                "url": "https://weread.qq.com",
+                "icon": "https://www.google.com/s2/favicons?domain=weread.qq.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 180,
+                "name": "豆瓣读书",
+                "desc": "书籍评分与书单",
+                "url": "https://book.douban.com",
+                "icon": "https://www.google.com/s2/favicons?domain=book.douban.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 181,
+                "name": "Project Gutenberg",
+                "desc": "免费公版电子书",
+                "url": "https://www.gutenberg.org",
+                "icon": "https://www.google.com/s2/favicons?domain=www.gutenberg.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 182,
+                "name": "Standard Ebooks",
+                "desc": "精排公版电子书",
+                "url": "https://standardebooks.org",
+                "icon": "https://www.google.com/s2/favicons?domain=standardebooks.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 183,
+                "name": "Internet Archive",
+                "desc": "互联网档案馆",
+                "url": "https://archive.org",
+                "icon": "https://www.google.com/s2/favicons?domain=archive.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 184,
+                "name": "Open Library",
+                "desc": "开放图书馆目录",
+                "url": "https://openlibrary.org",
+                "icon": "https://www.google.com/s2/favicons?domain=openlibrary.org&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "title": "阅读资讯",
+    "icon": "",
+    "nav": [
+      {
+        "id": 186,
+        "title": "科技资讯",
+        "icon": "",
+        "nav": [
+          {
+            "id": 187,
+            "title": "科技媒体",
+            "icon": "",
+            "nav": [
+              {
+                "id": 188,
+                "name": "Hacker News",
+                "desc": "硅谷科技新闻聚合",
+                "url": "https://news.ycombinator.com",
+                "icon": "https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 189,
+                "name": "Product Hunt",
+                "desc": "新产品发现平台",
+                "url": "https://www.producthunt.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.producthunt.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 190,
+                "name": "36氪",
+                "desc": "创投与科技媒体",
+                "url": "https://36kr.com",
+                "icon": "https://www.google.com/s2/favicons?domain=36kr.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 191,
+                "name": "少数派",
+                "desc": "数字生活与效率工具",
+                "url": "https://sspai.com",
+                "icon": "https://www.google.com/s2/favicons?domain=sspai.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 192,
+                "name": "机器之心",
+                "desc": "AI 行业资讯",
+                "url": "https://www.jiqizhixin.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.jiqizhixin.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 193,
+                "name": "InfoQ 中文",
+                "desc": "技术社区与资讯",
+                "url": "https://www.infoq.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.infoq.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 194,
+                "name": "V2EX",
+                "desc": "创意工作者社区",
+                "url": "https://www.v2ex.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.v2ex.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 195,
+                "name": "LINUX DO",
+                "desc": "中文技术社区",
+                "url": "https://linux.do",
+                "icon": "https://www.google.com/s2/favicons?domain=linux.do&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 196,
+        "title": "新闻媒体",
+        "icon": "",
+        "nav": [
+          {
+            "id": 197,
+            "title": "国内外媒体",
+            "icon": "",
+            "nav": [
+              {
+                "id": 198,
+                "name": "BBC 中文",
+                "desc": "BBC 中文新闻",
+                "url": "https://www.bbc.com/zhongwen",
+                "icon": "https://www.google.com/s2/favicons?domain=www.bbc.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 199,
+                "name": "Reuters 路透社",
+                "desc": "国际新闻通讯社",
+                "url": "https://www.reuters.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 200,
+                "name": "AP News 美联社",
+                "desc": "国际新闻通讯社",
+                "url": "https://apnews.com",
+                "icon": "https://www.google.com/s2/favicons?domain=apnews.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 201,
+                "name": "澎湃新闻",
+                "desc": "时政与思想资讯",
+                "url": "https://www.thepaper.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.thepaper.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 202,
+                "name": "财新网",
+                "desc": "财经新闻媒体",
+                "url": "https://www.caixin.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.caixin.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 203,
+                "name": "联合早报",
+                "desc": "新加坡华文媒体",
+                "url": "https://www.zaobao.com.sg",
+                "icon": "https://www.google.com/s2/favicons?domain=www.zaobao.com.sg&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 204,
+        "title": "博客与社区",
+        "icon": "",
+        "nav": [
+          {
+            "id": 205,
+            "title": "内容平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 206,
+                "name": "知乎",
+                "desc": "中文问答社区",
+                "url": "https://www.zhihu.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.zhihu.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 207,
+                "name": "豆瓣",
+                "desc": "书影音与兴趣社区",
+                "url": "https://www.douban.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.douban.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 208,
+                "name": "Medium",
+                "desc": "英文博客平台",
+                "url": "https://medium.com",
+                "icon": "https://www.google.com/s2/favicons?domain=medium.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 209,
+                "name": "Substack",
+                "desc": "Newsletter 订阅平台",
+                "url": "https://substack.com",
+                "icon": "https://www.google.com/s2/favicons?domain=substack.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 210,
+                "name": "Reddit",
+                "desc": "全球论坛社区",
+                "url": "https://www.reddit.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.reddit.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 211,
+                "name": "X",
+                "desc": "原 Twitter 社交平台",
+                "url": "https://x.com",
+                "icon": "https://www.google.com/s2/favicons?domain=x.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 212,
+                "name": "Telegram Web",
+                "desc": "Telegram 网页版",
+                "url": "https://web.telegram.org",
+                "icon": "https://www.google.com/s2/favicons?domain=web.telegram.org&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "title": "影音娱乐",
+    "icon": "",
+    "nav": [
+      {
+        "id": 214,
+        "title": "视频",
+        "icon": "",
+        "nav": [
+          {
+            "id": 215,
+            "title": "视频平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 216,
+                "name": "YouTube",
+                "desc": "全球视频平台",
+                "url": "https://www.youtube.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 217,
+                "name": "哔哩哔哩",
+                "desc": "中文视频与弹幕社区",
+                "url": "https://www.bilibili.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.bilibili.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 218,
+                "name": "Netflix",
+                "desc": "流媒体影视平台",
+                "url": "https://www.netflix.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.netflix.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 219,
+                "name": "爱奇艺",
+                "desc": "中文长视频平台",
+                "url": "https://www.iqiyi.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.iqiyi.com&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 220,
+                "name": "腾讯视频",
+                "desc": "中文长视频平台",
+                "url": "https://v.qq.com",
+                "icon": "https://www.google.com/s2/favicons?domain=v.qq.com&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 221,
+                "name": "优酷",
+                "desc": "中文长视频平台",
+                "url": "https://www.youku.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.youku.com&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 222,
+                "name": "Twitch",
+                "desc": "游戏直播平台",
+                "url": "https://www.twitch.tv",
+                "icon": "https://www.google.com/s2/favicons?domain=www.twitch.tv&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 223,
+                "name": "Vimeo",
+                "desc": "高清视频创作平台",
+                "url": "https://vimeo.com",
+                "icon": "https://www.google.com/s2/favicons?domain=vimeo.com&sz=64",
+                "rate": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 224,
+        "title": "音乐",
+        "icon": "",
+        "nav": [
+          {
+            "id": 225,
+            "title": "音乐平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 226,
+                "name": "Spotify",
+                "desc": "全球流媒体音乐",
+                "url": "https://open.spotify.com",
+                "icon": "https://www.google.com/s2/favicons?domain=open.spotify.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 227,
+                "name": "Apple Music",
+                "desc": "苹果流媒体音乐",
+                "url": "https://music.apple.com",
+                "icon": "https://www.google.com/s2/favicons?domain=music.apple.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 228,
+                "name": "网易云音乐",
+                "desc": "中文音乐平台",
+                "url": "https://music.163.com",
+                "icon": "https://www.google.com/s2/favicons?domain=music.163.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 229,
+                "name": "QQ 音乐",
+                "desc": "中文音乐平台",
+                "url": "https://y.qq.com",
+                "icon": "https://www.google.com/s2/favicons?domain=y.qq.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 230,
+                "name": "YouTube Music",
+                "desc": "YouTube 音乐服务",
+                "url": "https://music.youtube.com",
+                "icon": "https://www.google.com/s2/favicons?domain=music.youtube.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 231,
+                "name": "Bandcamp",
+                "desc": "独立音乐人平台",
+                "url": "https://bandcamp.com",
+                "icon": "https://www.google.com/s2/favicons?domain=bandcamp.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 232,
+        "title": "游戏",
+        "icon": "",
+        "nav": [
+          {
+            "id": 233,
+            "title": "游戏平台",
+            "icon": "",
+            "nav": [
+              {
+                "id": 234,
+                "name": "Steam",
+                "desc": "PC 游戏平台",
+                "url": "https://store.steampowered.com",
+                "icon": "https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 235,
+                "name": "Epic Games Store",
+                "desc": "Epic 游戏商店",
+                "url": "https://store.epicgames.com",
+                "icon": "https://www.google.com/s2/favicons?domain=store.epicgames.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 236,
+                "name": "GOG",
+                "desc": "无 DRM 游戏商店",
+                "url": "https://www.gog.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.gog.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 237,
+                "name": "itch.io",
+                "desc": "独立游戏平台",
+                "url": "https://itch.io",
+                "icon": "https://www.google.com/s2/favicons?domain=itch.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 238,
+                "name": "TapTap",
+                "desc": "手游发现与社区",
+                "url": "https://www.taptap.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.taptap.cn&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 239,
+    "title": "生活服务",
+    "icon": "",
+    "nav": [
+      {
+        "id": 240,
+        "title": "出行",
+        "icon": "",
+        "nav": [
+          {
+            "id": 241,
+            "title": "地图与交通",
+            "icon": "",
+            "nav": [
+              {
+                "id": 242,
+                "name": "Google 地图",
+                "desc": "全球地图与导航",
+                "url": "https://maps.google.com",
+                "icon": "https://www.google.com/s2/favicons?domain=maps.google.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 243,
+                "name": "高德地图",
+                "desc": "国内地图导航",
+                "url": "https://www.amap.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.amap.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 244,
+                "name": "百度地图",
+                "desc": "国内地图服务",
+                "url": "https://map.baidu.com",
+                "icon": "https://www.google.com/s2/favicons?domain=map.baidu.com&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 245,
+                "name": "12306",
+                "desc": "铁路火车票预订",
+                "url": "https://www.12306.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.12306.cn&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 246,
+                "name": "携程旅行",
+                "desc": "机票酒店预订",
+                "url": "https://www.ctrip.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.ctrip.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 247,
+                "name": "Skyscanner 天巡",
+                "desc": "机票比价搜索",
+                "url": "https://www.skyscanner.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.skyscanner.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 248,
+                "name": "Booking.com",
+                "desc": "全球酒店预订",
+                "url": "https://www.booking.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.booking.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 249,
+                "name": "Airbnb 爱彼迎",
+                "desc": "民宿短租平台",
+                "url": "https://www.airbnb.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.airbnb.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 250,
+        "title": "天气与快递",
+        "icon": "",
+        "nav": [
+          {
+            "id": 251,
+            "title": "日常查询",
+            "icon": "",
+            "nav": [
+              {
+                "id": 252,
+                "name": "Windy",
+                "desc": "专业气象可视化",
+                "url": "https://www.windy.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.windy.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 253,
+                "name": "中国天气网",
+                "desc": "国内天气预报",
+                "url": "http://www.weather.com.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.weather.com.cn&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 254,
+                "name": "快递100",
+                "desc": "快递单号查询",
+                "url": "https://www.kuaidi100.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.kuaidi100.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 255,
+                "name": "菜鸟",
+                "desc": "快递查询与寄件",
+                "url": "https://www.cainiao.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.cainiao.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 256,
+                "name": "顺丰速运",
+                "desc": "顺丰官网寄查件",
+                "url": "https://www.sf-express.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.sf-express.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 257,
+        "title": "购物与政务",
+        "icon": "",
+        "nav": [
+          {
+            "id": 258,
+            "title": "购物",
+            "icon": "",
+            "nav": [
+              {
+                "id": 259,
+                "name": "京东",
+                "desc": "综合电商平台",
+                "url": "https://www.jd.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.jd.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 260,
+                "name": "淘宝",
+                "desc": "综合电商平台",
+                "url": "https://www.taobao.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.taobao.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 261,
+                "name": "什么值得买",
+                "desc": "购物优惠与评测",
+                "url": "https://www.smzdm.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.smzdm.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 262,
+                "name": "Amazon",
+                "desc": "全球电商平台",
+                "url": "https://www.amazon.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.amazon.com&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 263,
+            "title": "政务与医疗",
+            "icon": "",
+            "nav": [
+              {
+                "id": 264,
+                "name": "国家政务服务平台",
+                "desc": "全国政务服务入口",
+                "url": "https://gjzwfw.www.gov.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=gjzwfw.www.gov.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 265,
+                "name": "学信网",
+                "desc": "学历学籍查询",
+                "url": "https://www.chsi.com.cn",
+                "icon": "https://www.google.com/s2/favicons?domain=www.chsi.com.cn&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 266,
+                "name": "丁香医生",
+                "desc": "医疗健康资讯",
+                "url": "https://dxy.com",
+                "icon": "https://www.google.com/s2/favicons?domain=dxy.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 267,
+    "title": "自托管与网络",
+    "icon": "",
+    "nav": [
+      {
+        "id": 268,
+        "title": "自托管应用",
+        "icon": "",
+        "nav": [
+          {
+            "id": 269,
+            "title": "家庭服务器",
+            "icon": "",
+            "nav": [
+              {
+                "id": 270,
+                "name": "Awesome Selfhosted",
+                "desc": "自托管应用大全清单",
+                "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+                "icon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 271,
+                "name": "CasaOS",
+                "desc": "家庭云系统",
+                "url": "https://casaos.io",
+                "icon": "https://www.google.com/s2/favicons?domain=casaos.io&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 272,
+                "name": "Immich",
+                "desc": "自托管照片备份",
+                "url": "https://immich.app",
+                "icon": "https://www.google.com/s2/favicons?domain=immich.app&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 273,
+                "name": "Nextcloud",
+                "desc": "自托管网盘与协作",
+                "url": "https://nextcloud.com",
+                "icon": "https://www.google.com/s2/favicons?domain=nextcloud.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 274,
+                "name": "Jellyfin",
+                "desc": "开源媒体服务器",
+                "url": "https://jellyfin.org",
+                "icon": "https://www.google.com/s2/favicons?domain=jellyfin.org&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 275,
+                "name": "Home Assistant",
+                "desc": "开源智能家居中枢",
+                "url": "https://www.home-assistant.io",
+                "icon": "https://www.google.com/s2/favicons?domain=www.home-assistant.io&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 276,
+                "name": "Pi-hole",
+                "desc": "局域网广告拦截 DNS",
+                "url": "https://pi-hole.net",
+                "icon": "https://www.google.com/s2/favicons?domain=pi-hole.net&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 277,
+                "name": "Portainer",
+                "desc": "Docker 图形化管理",
+                "url": "https://www.portainer.io",
+                "icon": "https://www.google.com/s2/favicons?domain=www.portainer.io&sz=64",
+                "rate": 4
+              }
+            ]
+          },
+          {
+            "id": 278,
+            "title": "反代与组网",
+            "icon": "",
+            "nav": [
+              {
+                "id": 279,
+                "name": "Caddy",
+                "desc": "自动 HTTPS 的 Web 服务器",
+                "url": "https://caddyserver.com",
+                "icon": "https://www.google.com/s2/favicons?domain=caddyserver.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 280,
+                "name": "Nginx Proxy Manager",
+                "desc": "反向代理图形管理",
+                "url": "https://nginxproxymanager.com",
+                "icon": "https://www.google.com/s2/favicons?domain=nginxproxymanager.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 281,
+                "name": "Tailscale",
+                "desc": "基于 WireGuard 的组网",
+                "url": "https://tailscale.com",
+                "icon": "https://www.google.com/s2/favicons?domain=tailscale.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 282,
+                "name": "WireGuard",
+                "desc": "现代 VPN 协议官网",
+                "url": "https://www.wireguard.com",
+                "icon": "https://www.google.com/s2/favicons?domain=www.wireguard.com&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 283,
+        "title": "免费资源",
+        "icon": "",
+        "nav": [
+          {
+            "id": 284,
+            "title": "免费层与托管",
+            "icon": "",
+            "nav": [
+              {
+                "id": 285,
+                "name": "Free for Developers",
+                "desc": "开发者免费服务清单",
+                "url": "https://free-for.dev",
+                "icon": "https://www.google.com/s2/favicons?domain=free-for.dev&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 286,
+                "name": "Cloudflare Workers",
+                "desc": "边缘无服务器计算",
+                "url": "https://workers.cloudflare.com",
+                "icon": "https://www.google.com/s2/favicons?domain=workers.cloudflare.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 287,
+                "name": "GitHub Pages",
+                "desc": "GitHub 静态站托管",
+                "url": "https://pages.github.com",
+                "icon": "https://www.google.com/s2/favicons?domain=pages.github.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 288,
+                "name": "Oracle Cloud 免费层",
+                "desc": "甲骨文云免费资源",
+                "url": "https://www.oracle.com/cloud/free/",
+                "icon": "https://www.google.com/s2/favicons?domain=www.oracle.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 289,
+                "name": "EU.org",
+                "desc": "免费二级域名",
+                "url": "https://nic.eu.org",
+                "icon": "https://www.google.com/s2/favicons?domain=nic.eu.org&sz=64",
+                "rate": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 290,
+        "title": "网络工具",
+        "icon": "",
+        "nav": [
+          {
+            "id": 291,
+            "title": "客户端与文档",
+            "icon": "",
+            "nav": [
+              {
+                "id": 292,
+                "name": "Clash Verge Rev",
+                "desc": "Mihomo 图形客户端",
+                "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+                "icon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 293,
+                "name": "Mihomo 文档",
+                "desc": "Mihomo 内核文档",
+                "url": "https://wiki.metacubex.one",
+                "icon": "https://www.google.com/s2/favicons?domain=wiki.metacubex.one&sz=64",
+                "rate": 5
+              },
+              {
+                "id": 294,
+                "name": "v2rayN",
+                "desc": "Windows 代理客户端",
+                "url": "https://github.com/2dust/v2rayN",
+                "icon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 295,
+                "name": "sing-box",
+                "desc": "通用代理平台文档",
+                "url": "https://sing-box.sagernet.org",
+                "icon": "https://www.google.com/s2/favicons?domain=sing-box.sagernet.org&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 296,
+                "name": "Cloudflare Radar",
+                "desc": "全球互联网流量洞察",
+                "url": "https://radar.cloudflare.com",
+                "icon": "https://www.google.com/s2/favicons?domain=radar.cloudflare.com&sz=64",
+                "rate": 4
+              },
+              {
+                "id": 297,
+                "name": "RIPE Atlas",
+                "desc": "全球网络测量平台",
+                "url": "https://atlas.ripe.net",
+                "icon": "https://www.google.com/s2/favicons?domain=atlas.ripe.net&sz=64",
+                "rate": 3
+              },
+              {
+                "id": 298,
+                "name": "HE BGP Toolkit",
+                "desc": "BGP 路由查询工具",
+                "url": "https://bgp.he.net",
+                "icon": "https://www.google.com/s2/favicons?domain=bgp.he.net&sz=64",
+                "rate": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
